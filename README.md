@@ -56,11 +56,9 @@ phishing-simulation-gophish/
 
 1. **Deploy GoPhish Server**
    ```bash
-   # Download and extract GoPhish
    wget https://github.com/gophish/gophish/releases/download/v0.12.0/gophish-v0.12.0-linux-64bit.zip
    unzip gophish-v0.12.0-linux-64bit.zip
    
-   # Configure config.json
    cp config.json.example config.json
    ```
 
