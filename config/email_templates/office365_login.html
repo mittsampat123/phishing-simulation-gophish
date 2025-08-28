@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft Office 365</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background-color: #f3f2f1; }
+        .container { max-width: 600px; margin: 0 auto; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .header { background: #0078d4; color: white; padding: 20px; text-align: center; border-radius: 8px 8px 0 0; }
+        .content { padding: 30px; }
+        .button { background: #0078d4; color: white; padding: 12px 30px; text-decoration: none; border-radius: 4px; display: inline-block; margin: 20px 0; }
+        .footer { background: #f3f2f1; padding: 20px; text-align: center; font-size: 12px; color: #666; border-radius: 0 0 8px 8px; }
+        .logo { width: 120px; height: auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://img.icons8.com/color/96/000000/microsoft-office-2019.png" alt="Office 365" class="logo">
+            <h1>Office 365 Security Update</h1>
+        </div>
+        <div class="content">
+            <p>Dear Valued User,</p>
+            
+            <p>We have detected unusual login activity on your Office 365 account from an unrecognized device. To ensure the security of your account and prevent unauthorized access, we require immediate verification.</p>
+            
+            <p><strong>Account Details:</strong></p>
+            <ul>
+                <li>Account: {{.Email}}</li>
+                <li>Last Login: Recent Activity Detected</li>
+                <li>Location: Unknown Device</li>
+            </ul>
+            
+            <p>If this was you, please verify your identity by clicking the button below. If you did not attempt to access your account, please contact our security team immediately.</p>
+            
+            <div style="text-align: center;">
+                <a href="{{.URL}}" class="button">Verify Account Access</a>
+            </div>
+            
+            <p><strong>Important:</strong> This verification must be completed within the next 30 minutes to prevent account suspension.</p>
+            
+            <p>Thank you for your prompt attention to this security matter.</p>
+            
+            <p>Best regards,<br>
+            Microsoft Office 365 Security Team</p>
+        </div>
+        <div class="footer">
+            <p>This is an automated security message from Microsoft Office 365.<br>
+            Please do not reply to this email. For support, contact your IT administrator.</p>
+            <p>&copy; 2024 Microsoft Corporation. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
